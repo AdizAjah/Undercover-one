@@ -1,0 +1,81 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    text-align: center;
+    padding-top: 50px;
+}
+
+#app {
+    max-width: 600px;
+    margin: 0 auto;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+input, button {
+    padding: 10px;
+    margin: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+#playerListLobby, #descriptionsList, #playerVoteList {
+    list-style-type: none;
+    padding: 0;
+}
+
+#playerListLobby li, #descriptionsList li, #playerVoteList li {
+    padding: 5px;
+    border-bottom: 1px solid #eee;
+}
+
+#game-screen button {
+    background-color: #28a745;
+}
+
+#game-screen button:hover {
+    background-color: #218838;
+}
+
+#voting-area button {
+    width: 100%;
+    margin-bottom: 5px;
+}
+
+#chat-area {
+    margin-top: 20px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    text-align: left;
+}
+
+#chat-messages {
+    height: 150px;
+    overflow-y: auto;
+    border-bottom: 1px solid #eee;
+    margin-bottom: 10px;
+    padding: 5px;
+}
+
+#chat-input-area {
+    display: flex;
+    gap: 5px;
+}
+
+#chatInput {
+    flex-grow: 1;
+}

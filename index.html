@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Undercover Online</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <div id="lobby-screen">
+            <h1>Undercover Online</h1>
+            <input type="text" id="playerNameInput" placeholder="Nama Kamu" />
+            <button id="joinGameBtn">Gabung Game</button>
+
+            <div id="waiting-area" style="display:none;">
+                <h2>Menunggu Pemain...</h2>
+                <ul id="playerListLobby"></ul>
+                <button id="startGameBtn">Mulai Game</button>
+            </div>
+        </div>
+
+        <div id="game-screen" style="display:none;">
+            <h2 id="yourRoleDisplay"></h2>
+            <h3 id="yourWordDisplay"></h3>
+            
+            <div id="game-info">
+                <p id="turnInfo"></p>
+                <div id="description-input-area">
+                    <input type="text" id="descriptionInput" placeholder="Deskripsi kata kamu (1 kata)" />
+                    <button id="submitDescriptionBtn">Kirim</button>
+                </div>
+                <div id="descriptions-list-area" style="display:none;">
+                    <h4>Deskripsi Pemain:</h4>
+                    <ul id="descriptionsList"></ul>
+                </div>
+            </div>
+
+            <div id="voting-area" style="display:none;">
+                <h4>Waktu Voting!</h4>
+                <p>Pilih siapa yang kamu curigai:</p>
+                <ul id="playerVoteList"></ul>
+            </div>
+            
+            <div id="results-area" style="display:none;">
+                <h4>Hasil Eliminasi:</h4>
+                <p id="eliminatedPlayerInfo"></p>
+                <div id="mr-white-guess-area" style="display:none;">
+                    <p>Mr. White, coba tebak kata rahasianya:</p>
+                    <input type="text" id="mrWhiteGuessInput" />
+                    <button id="submitMrWhiteGuessBtn">Tebak!</button>
+                </div>
+                <h3 id="finalResult"></h3>
+            </div>
+            
+            <div id="chat-area">
+                <h4>Chat Umum:</h4>
+                <div id="chat-messages"></div>
+                <div id="chat-input-area">
+                    <input type="text" id="chatInput" placeholder="Ketik pesan..." />
+                    <button id="sendChatBtn">Kirim</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="client.js"></script>
+</body>
+</html>
